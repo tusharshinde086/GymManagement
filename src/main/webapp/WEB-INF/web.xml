@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<web-app xmlns="http://xmlns.jcp.org/xml/ns/javaee"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://xmlns.jcp.org/xml/ns/javaee 
+                             http://xmlns.jcp.org/xml/ns/javaee/web-app_3_1.xsd"
+         version="3.1">
+
+    <!-- Add Member Servlet -->
+    <servlet>
+        <servlet-name>AddMemberServlet</servlet-name>
+        <servlet-class>com.gym.controller.AddMemberServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>AddMemberServlet</servlet-name>
+        <url-pattern>/add-member</url-pattern>
+    </servlet-mapping>
+
+    <!-- List Members Servlet -->
+    <servlet>
+        <servlet-name>ListMemberServlet</servlet-name>
+        <servlet-class>com.gym.controller.ListMemberServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>ListMemberServlet</servlet-name>
+        <url-pattern>/list-members</url-pattern>
+    </servlet-mapping>
+
+    <!-- Update Member Servlet -->
+    <servlet>
+        <servlet-name>UpdateMemberServlet</servlet-name>
+        <servlet-class>com.gym.controller.UpdateMemberServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>UpdateMemberServlet</servlet-name>
+        <url-pattern>/update-member</url-pattern>
+    </servlet-mapping>
+
+    <!-- Delete Member Servlet -->
+    <servlet>
+        <servlet-name>DeleteMemberServlet</servlet-name>
+        <servlet-class>com.gym.controller.DeleteMemberServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>DeleteMemberServlet</servlet-name>
+        <url-pattern>/delete-member</url-pattern>
+    </servlet-mapping>
+
+    <!-- Default homepage -->
+    <welcome-file-list>
+        <welcome-file>index.jsp</welcome-file>
+    </welcome-file-list>
+
+</web-app>
